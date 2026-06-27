@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "realestate",
+      "label": "Real Estate",
+      "description": "Property investment analysis — valuation, rent forecasting, price growth.",
+      "analyses": [
+        { "kind": "summary", "label": "Summary & KPIs" },
+        { "kind": "dcf", "label": "Property DCF" },
+        { "kind": "forecast_ml", "label": "Rent forecast" },
+        { "kind": "growth", "label": "Price growth" }
+      ],
+      "docTypes": [
+        { "value": "investment memo", "label": "Investment memo" },
+        { "value": "report", "label": "Report" }
+      ]
+    },
+    {
+      "id": "saas",
+      "label": "SaaS & Subscriptions",
+      "description": "Retention, churn, and growth for subscription businesses.",
+      "analyses": [
+        { "kind": "summary", "label": "Summary & KPIs" },
+        { "kind": "cohort", "label": "Retention cohorts" },
+        { "kind": "survival", "label": "Churn (time-to-churn)" },
+        { "kind": "growth", "label": "MRR growth" }
+      ],
+      "docTypes": [
+        { "value": "report", "label": "Report" },
+        { "value": "investment memo", "label": "Investment memo" }
+      ]
+    },
+    {
+      "id": "creditrisk",
+      "label": "Banking & Credit Risk",
+      "description": "Default timing and drivers for a loan book.",
+      "analyses": [
+        { "kind": "summary", "label": "Summary & KPIs" },
+        { "kind": "survival", "label": "Time-to-default" },
+        { "kind": "cox", "label": "Default drivers" },
+        { "kind": "ratios", "label": "Key ratios" }
+      ],
+      "docTypes": [
+        { "value": "report", "label": "Report" }
+      ]
+    },
+    {
+      "id": "economics",
+      "label": "Economics & Forecasting",
+      "description": "Time-series forecasting and trend analysis.",
+      "analyses": [
+        { "kind": "summary", "label": "Summary & KPIs" },
+        { "kind": "forecast_ml", "label": "ARIMA forecast" },
+        { "kind": "growth", "label": "Growth rates" },
+        { "kind": "variance", "label": "Variance vs prior" }
+      ],
+      "docTypes": [
+        { "value": "research", "label": "Research brief" },
+        { "value": "report", "label": "Report" }
+      ]
+    }
+  ]
+}
