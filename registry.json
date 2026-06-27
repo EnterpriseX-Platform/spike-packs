@@ -5,6 +5,7 @@
       "id": "realestate",
       "label": "Real Estate",
       "description": "Property investment analysis — valuation, rent forecasting, price growth.",
+      "category": "Finance",
       "analyses": [
         { "kind": "summary", "label": "Summary & KPIs" },
         { "kind": "dcf", "label": "Property DCF" },
@@ -20,6 +21,7 @@
       "id": "saas",
       "label": "SaaS & Subscriptions",
       "description": "Retention, churn, and growth for subscription businesses.",
+      "category": "Growth",
       "analyses": [
         { "kind": "summary", "label": "Summary & KPIs" },
         { "kind": "cohort", "label": "Retention cohorts" },
@@ -35,6 +37,7 @@
       "id": "creditrisk",
       "label": "Banking & Credit Risk",
       "description": "Default timing and drivers for a loan book.",
+      "category": "Risk",
       "analyses": [
         { "kind": "summary", "label": "Summary & KPIs" },
         { "kind": "survival", "label": "Time-to-default" },
@@ -49,6 +52,7 @@
       "id": "economics",
       "label": "Economics & Forecasting",
       "description": "Time-series forecasting and trend analysis.",
+      "category": "Research",
       "analyses": [
         { "kind": "summary", "label": "Summary & KPIs" },
         { "kind": "forecast_ml", "label": "ARIMA forecast" },
@@ -64,6 +68,7 @@
       "id": "marketing",
       "label": "Marketing Analytics",
       "description": "Campaign performance, customer cohorts, and growth.",
+      "category": "Growth",
       "analyses": [
         { "kind": "summary", "label": "Summary & KPIs" },
         { "kind": "cohort", "label": "Campaign cohorts" },
