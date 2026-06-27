@@ -59,6 +59,20 @@
         { "value": "research", "label": "Research brief" },
         { "value": "report", "label": "Report" }
       ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing Analytics",
+      "description": "Campaign performance, customer cohorts, and growth.",
+      "analyses": [
+        { "kind": "summary", "label": "Summary & KPIs" },
+        { "kind": "cohort", "label": "Campaign cohorts" },
+        { "kind": "growth", "label": "Channel growth" },
+        { "kind": "variance", "label": "Spend variance" }
+      ],
+      "docTypes": [
+        { "value": "report", "label": "Report" }
+      ]
     }
   ]
 }
